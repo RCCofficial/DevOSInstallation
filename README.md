@@ -14,4 +14,4 @@ Open `index.html` in a web browser.
 
 ## GitHub Pages
 
-In the repository settings, open **Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+Published at: https://rccofficial.github.io/DevOSInstallation/
